@@ -1,5 +1,21 @@
 # Changelog
 
+### v1.2.4
+* Full migration from MVN build to Gradle build
+* Removed unnecessary `android:allowBackup` from library manifest
+* `getDisplayMatrix()` now returns copy of display matrix, not a reference to currently used one
+* Reinit library in `onAttachedToWindow()` prevents problem with `ImageView no longer exists` error (issue #225)
+* Allow to change all scaling levels at once (not one-by-one)
+* Fixed usage of LogManager (now can the library be correctly silenced)
+* OnScaleChangedListener now responds to animation events correctly (PR #255)
+
+### v1.2.3
+* Extracting currently visible part of PhotoView as Bitmap (code: [e66d077f](https://github.com/chrisbanes/PhotoView/commit/e66d077fc0829caa8595dc6d5346bcd18479161c), sample: [3f2b0c0](https://github.com/chrisbanes/PhotoView/commit/3f2b0c08f5260b2b313c97534ece954db9a29029))
+* Option to set custom OnDoubleTapListener ([edd33932](https://github.com/chrisbanes/PhotoView/commit/edd3393217e2c1e408369216fc98656e1b8eda69))
+* Fixed problem of edge dragging with ViewPager (issues #98 and #103)
+* Added example integration with Android-Universal-Image-Loader
+* Fixed problem with NaN/Infinite scale factors ([f2b4114d](https://github.com/chrisbanes/PhotoView/commit/f2b4114d045fcf5e3c3aef3d20459830cc7e9fbe))
+
 ### v1.2.2
 * New version of Support library (v13)
 * Support for Gradle integration
